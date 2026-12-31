@@ -1,0 +1,10 @@
+.env
+data/
+reports/
+*.db
+*.xlsx
+.venv/
+__pycache__/
+*.pyc
+logs/
+.vscode/
